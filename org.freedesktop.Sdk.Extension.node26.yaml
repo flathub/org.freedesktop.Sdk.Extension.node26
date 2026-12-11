@@ -26,8 +26,8 @@ modules:
   - name: node
     sources:
       - type: archive
-        url: https://nodejs.org/dist/v26.14.0/node-v26.14.0.tar.xz
-        sha256: 41986f2c0cca26730f1861865b4f2ef51b15abc16865f564ca20f87010aad622
+        url: https://nodejs.org/dist/v26.15.0/node-v26.15.0.tar.xz
+        sha256: b41e7fba2d7ecb25d3a6155bb6a4308023ac1df783e05ae078d3e24340235f4b
         x-checker-data:
           type: json
           url: https://nodejs.org/dist/index.json
